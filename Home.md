@@ -8,7 +8,7 @@ Lets use the GitHub flow with Pull requests - [read here](https://guides.github.
 
 ## How to Write a Git Commit Message
 The main idea is taken from here - [https://chris.beams.io/posts/git-commit/](https://chris.beams.io/posts/git-commit/).
-But somee rules are changed. 
+But some rules are changed. 
 
 ### Rules of a great Git commit message
 1. Capitalize the subject line - [read more](https://chris.beams.io/posts/git-commit/#capitalize)
