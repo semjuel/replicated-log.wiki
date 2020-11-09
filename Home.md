@@ -12,7 +12,7 @@ But some rules are changed.
 
 ### Rules of a great Git commit message
 1. Capitalize the subject line - [read more](https://chris.beams.io/posts/git-commit/#capitalize)
-2. The subject should starts with reference to the issue in Github, for insance: `[#1] Add docker-compose file`. Where `[#1]` is a issue number - https://github.com/semjuel/replicated-log/issues/1
+2. The subject should starts with reference to the issue in Github, for insance: `[#1] Add docker-compose file`. Where `[#1]` is an issue number - https://github.com/semjuel/replicated-log/issues/1
 3. Do not end the subject line with a period - [read more](https://chris.beams.io/posts/git-commit/#end)
 4. Use the imperative mood in the subject line - [read more](https://chris.beams.io/posts/git-commit/#imperative)
 
